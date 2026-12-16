@@ -1,0 +1,42 @@
+{
+  "name": "cli-output-compressor",
+  "version": "0.1.0",
+  "description": "Reduce LLM token use from command output in Claude Code, Codex CLI and Gemini CLI without ever rewriting the command.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "cli-output-compressor": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "tokens",
+    "cli",
+    "output-compression",
+    "claude-code",
+    "codex-cli",
+    "gemini-cli",
+    "hooks",
+    "ai-agents"
+  ]
+}
